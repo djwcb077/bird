@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Flappy Bird AI Training</h1>
+        <div class="controls">
+            <button id="aiModeBtn" class="active">AI Mode</button>
+            <button id="humanModeBtn">Play Yourself</button>
+        </div>
+        <div class="stats" id="aiStats">
+            <p>Generation: <span id="gen">1</span></p>
+            <p>Alive: <span id="alive">0</span></p>
+            <p>High Score: <span id="score">0</span></p>
+        </div>
+        <div class="stats" id="humanStats" style="display: none;">
+            <p>Score: <span id="humanScore">0</span></p>
+            <p>Best: <span id="humanBest">0</span></p>
+        </div>
+        <canvas id="gameCanvas" width="400" height="500"></canvas>
+        <div class="controls" id="aiControls">
+            <button id="speedBtn">Speed: x1</button>
+            <button id="saveBtn">Save Best Brain</button>
+        </div>
+        <p class="desc" id="descText">Watch the AI learn to play! The birds will evolve over generations.</p>
+        <p class="desc" id="humanDesc" style="display: none;">Press <strong>SPACE</strong> or <strong>UP ARROW</strong> to Jump!</p>
+    </div>
+    <script src="network.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
